@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Data and local state
+data/
+*.parquet
+*.duckdb
+.dlt/secrets.toml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
