@@ -5,11 +5,11 @@
 
 ## Context
 
-Dashboards and visualization for non-techncical users, connects into the engine and runs over our business models/reports.
+Dashboards and visualization for non-technical users, connects into the engine and runs over our business models/reports.
 
 ## Decision
 
-Metabase, as it's opensoure and easy to setup.
+Metabase, as it's open source and easy to setup.
 
 ## Consequences
 

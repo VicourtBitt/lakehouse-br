@@ -5,7 +5,7 @@
 
 ## Context
 
-Schedules the pipeline, manage dependencies, retries, alerts and shows the timeline of each proccess.
+Schedules the pipeline, manage dependencies, retries, alerts and shows the timeline of each process.
 
 ## Decision
 
