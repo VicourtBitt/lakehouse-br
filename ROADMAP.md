@@ -4,7 +4,7 @@ Each phase is a GitHub milestone and each task is an issue. Tick the boxes here 
 
 ## Phase 0: setup and stack (Week 1)
 
-- [ ] Create README skeleton and ADR-001 recording the stack choices
+- [x] Create README skeleton and ADR-001 recording the stack choices
 - [ ] Add pre-commit with ruff and sqlfluff, plus a Makefile (`make up`, `make run`, `make test`)
 - [ ] Write a Docker Compose file with MinIO, Nessie and Trino
 - [ ] Confirm the data sources' formats, update frequency and licences
